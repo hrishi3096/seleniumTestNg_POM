@@ -28,6 +28,7 @@
         <version>7.11.0</version>
         <scope>test</scope>
     </dependency>
+
     <dependency>
     	<groupId>practice.com</groupId>
     	<artifactId>maven_practice</artifactId>
