@@ -19,8 +19,10 @@ public class MyProfilePage extends BasePage{
 		super(driver);
 	}
 	
-	public void openProfile() {
+	public void openProfile(WebDriver driver) throws InterruptedException {
 		click(openProfileBtn);
+//		driver.navigate().refresh();
+//		Thread.sleep(2000);
 	}
 	public void viewUpdate_Profile() {
 		click(viewUpdateProfile);
@@ -28,4 +30,8 @@ public class MyProfilePage extends BasePage{
 	public void uploadFile(String filePath) {
 		type(uploadResume, filePath);
 	}
+	public void scrollToUploadResume() {
+		scroll(uploadResume);
+	}
+	
 }

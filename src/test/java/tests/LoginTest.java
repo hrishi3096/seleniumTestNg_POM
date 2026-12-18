@@ -11,8 +11,8 @@ public class LoginTest extends BaseTest{
 	public void loginTest() throws InterruptedException {
 		 LoginPage loginpge =new LoginPage(driver);
 		 loginpge.clickLogin();
-		 loginpge.enterUsername("hrishikeshg3096@gmail.com");
-		 loginpge.enterPassword("@Hrishi3004");
+		 loginpge.enterUsername("ghrishikesh96@gmail.com");
+		 loginpge.enterPassword("@Hrishi3096");
 		 loginpge.clickLoginSubmit();
 		 Thread.sleep(5000);
 	}
