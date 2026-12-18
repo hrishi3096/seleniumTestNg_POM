@@ -1,5 +1,4 @@
 pipeline {
-
     agent any
 
     stages {
@@ -7,6 +6,12 @@ pipeline {
         stage('Checkout') {
             steps {
                 checkout scm
+            }
+        }
+
+        stage('Install Dependency') {
+            steps {
+                bat 'mvn -f "C:\\Users\\Dell\\eclipse-workspace\\maven_practice\\pom.xml" clean install'
             }
         }
 
